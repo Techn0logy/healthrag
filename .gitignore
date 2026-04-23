@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.DS_Store
+
+# Local artifacts
+index.pkl
+audit.log
+.env
+
+# Editor
+.vscode/
+.idea/

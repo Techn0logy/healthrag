@@ -1,0 +1,35 @@
+CMS Annual Wellness Visit: Coverage Summary (Synthetic Reference Document)
+
+This document is a synthetic reference written for demonstration purposes. It is not an official CMS publication and should not be used for billing or clinical decisions. Any resemblance to specific CMS language is incidental.
+
+Overview
+
+The Annual Wellness Visit (AWV) is a covered benefit under Medicare Part B for beneficiaries who have been enrolled in Part B for more than twelve months. The AWV is distinct from the Initial Preventive Physical Examination (IPPE), which is available only during the first twelve months of Part B enrollment. A beneficiary may receive one AWV every twelve months after the initial AWV.
+
+Eligibility
+
+To be eligible for an AWV, a beneficiary must have Medicare Part B coverage, must not have received an IPPE within the past twelve months, and must not have received a prior AWV within the past twelve months. The twelve-month interval is measured from the month of the previous visit, not from the exact date.
+
+Required Elements of the Initial AWV
+
+The initial AWV must include establishment of the beneficiary's medical and family history, measurement of height, weight, body mass index, and blood pressure, review of the beneficiary's potential risk factors for depression, review of functional ability and level of safety, establishment of a written screening schedule for the next five to ten years, establishment of a list of risk factors and conditions for which interventions are recommended, and personalized health advice and referrals as appropriate.
+
+Required Elements of Subsequent AWVs
+
+Each subsequent AWV must include an update to the medical and family history, an update to the list of current providers and suppliers, measurement of weight, blood pressure, and other routine measurements as deemed appropriate, detection of any cognitive impairment, update to the written screening schedule, update to the list of risk factors and conditions, and personalized health advice and referrals.
+
+Billing Codes
+
+AWVs are billed using HCPCS codes G0438 for the initial visit and G0439 for subsequent visits. These codes may not be billed on the same day as an IPPE (G0402). Evaluation and management services furnished on the same day as an AWV may be separately billable if they are medically necessary and distinct from the AWV, with modifier 25 appended to the E/M code.
+
+Telehealth Eligibility
+
+AWVs may be furnished via telehealth when delivered through an approved audio-video platform and when the beneficiary consents to telehealth delivery. Audio-only delivery is permitted under certain flexibilities but may be subject to expiration depending on current regulatory guidance. Providers should consult the most recent Medicare Learning Network guidance for the current status of audio-only AWVs.
+
+Documentation Requirements
+
+Providers must document each required element of the AWV in the medical record. Missing or incomplete documentation may result in claim denial or recoupment upon audit. The documentation must clearly distinguish the AWV elements from any separately billable E/M services performed during the same encounter.
+
+Effective Date and Version
+
+This reference document reflects synthetic guidance as of 2024. Real CMS guidance changes frequently; consult the current Medicare Learning Network (MLN) booklet and the Medicare Claims Processing Manual for authoritative current language.

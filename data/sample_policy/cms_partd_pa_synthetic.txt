@@ -1,0 +1,35 @@
+Medicare Part D Prior Authorization: Coverage Summary (Synthetic Reference Document)
+
+This document is a synthetic reference written for demonstration purposes. It is not an official CMS publication and should not be used for billing or clinical decisions.
+
+Overview
+
+Prior authorization (PA) is a utilization management tool used by Medicare Part D plan sponsors to require approval before certain drugs are covered. PA requirements are established by each plan and must comply with CMS guidance on coverage determinations and appeals. The intent of PA is to confirm medical necessity, to enforce step therapy where applicable, and to manage safety risks for high-cost or high-risk medications.
+
+Standard Timeframes
+
+For a standard coverage determination, a plan must notify the enrollee and the prescribing provider of the decision no later than seventy-two hours after receiving the request. For an expedited coverage determination, the plan must issue a decision no later than twenty-four hours after receipt. An expedited determination is warranted when applying the standard timeframe could seriously jeopardize the enrollee's life, health, or ability to regain maximum function.
+
+Information Required in a PA Request
+
+A complete PA request generally must include the enrollee's identification and plan information, the prescribed drug and strength, the prescribing provider's name and NPI, the diagnosis supporting medical necessity, documentation of any prior therapies tried and their outcomes, and any clinical notes relevant to medical necessity. Incomplete requests may result in a request for additional information, which pauses the decision clock until the information is received.
+
+Appeals
+
+An adverse coverage determination may be appealed. The first level of appeal is a redetermination by the plan, which must be completed within seven days for a standard appeal and seventy-two hours for an expedited appeal. Subsequent levels include reconsideration by an Independent Review Entity, a hearing before an Administrative Law Judge, Medicare Appeals Council review, and federal district court review. Timeframes and dollar thresholds for subsequent levels change periodically; providers and enrollees should consult current CMS guidance.
+
+Step Therapy
+
+Plans may require step therapy, which means an enrollee must first try a preferred drug before a non-preferred drug is covered. Exceptions to step therapy may be granted when the preferred drug is contraindicated, has been tried and failed, or is expected to be ineffective or harmful based on known clinical characteristics of the enrollee.
+
+Protected Classes
+
+Certain therapeutic classes are designated as protected classes, meaning plans must cover substantially all drugs in the class. These classes include antidepressants, antipsychotics, anticonvulsants, immunosuppressants for transplant rejection, antiretrovirals, and antineoplastics. PA may still apply within protected classes but cannot be used to effectively deny access to an entire class.
+
+Documentation and Audit
+
+Plans must maintain records of all coverage determinations and appeals and are subject to CMS audit. Documentation must support the decision rationale, the clinical evidence considered, and the timeliness of the response. Failure to meet timeliness or documentation standards may result in corrective action or sanctions.
+
+Effective Date and Version
+
+This reference document reflects synthetic guidance as of 2024. Consult current CMS Part D guidance for authoritative language.
